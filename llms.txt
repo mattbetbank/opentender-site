@@ -39,8 +39,8 @@ catering, trades and facilities management.
 - OpenTender never predicts a win. The promise is a complete, compliant
   response lodged before the deadline.
 - Client pricing is always the client's: OpenTender does not price the work.
-- Client documents are stored in Australia, used only for that client's
-  tenders, and never put into public tools.
+- Client documents are kept in a private folder for that client alone, used
+  only for that client's tenders, and never used to train an AI model.
 - No testimonials are published until they are real and named.
 
 ## Contact
