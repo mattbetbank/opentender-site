@@ -5,6 +5,16 @@
 > they end, so tenders are found before they are advertised. Any industry,
 > Australia wide. Run by Matt Sharp.
 
+## The product: OpenTender Autopilot
+
+OpenTender Autopilot is the main product: the whole tender process run for the
+client as one service. It finds the contracts coming up, decides which are
+worth bidding and says why, writes the response in the buyer's template,
+scores it against the buyer's published criteria, and keeps the client posted
+on their own page. Three things stay with the client: their price, their read
+of the final draft, and their signature on the lodgement. It is charged per
+response at the published prices below.
+
 ## What OpenTender does
 
 - Keeps a calendar of government contracts built from the buyers' own
@@ -16,6 +26,22 @@
 - Checks the site inspection date first on any live tender. Most councils make
   the inspection mandatory, so a tender that can no longer be inspected is
   already dead.
+
+## How it works
+
+1. Day 0: a meeting first, so both sides know it is the right fit, then one
+   page of plain-English terms within the hour. There is no self-serve sign-up.
+2. By day 3: one interview of about an hour, and one document list, sent once.
+3. Day 5: every open tender and every contract coming up for renewal in the
+   client's trade and region, each with a go or a no and the reason.
+4. The response: 5 business days for a council tender, 10 for a full RFT,
+   scored against the buyer's published criteria before the client sees it.
+5. The client reads it, prices it and lodges it from their own account.
+
+Each client has a private page (sign-in by emailed code, no password) showing
+what happens next, the responses in progress, and the contracts coming up in
+their patch. OpenTender writes for one client per tender, never two bidders on
+the same one.
 
 ## Prices (published, + GST)
 
@@ -48,3 +74,5 @@ catering, trades and facilities management.
 - Phone: 0424 996 704
 - Email: matt@opentender.com.au
 - Web: https://opentender.com.au/
+- Terms: https://opentender.com.au/terms.html
+- Privacy: https://opentender.com.au/privacy.html
