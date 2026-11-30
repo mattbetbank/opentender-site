@@ -341,3 +341,22 @@ html.js .reveal.in { opacity: 1; transform: none; }
   .panel { grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); padding: 60px 56px; align-items: start; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn { transition: none; } }
+
+/* Service and guide pages (1 Dec 2026): tables, steps and question headings inside .doc */
+.doc ol { padding-left: 22px; display: grid; gap: 6px; }
+.doc h3 { font: 600 1.05rem/1.4 var(--sans); color: var(--ink); margin: 20px 0 4px; }
+.doc .eyebrow a { color: inherit; }
+.doc-table, .doc table { width: 100%; border-collapse: collapse; margin: 6px 0 14px; font-size: 15.5px; }
+.doc th, .doc td { text-align: left; vertical-align: top; padding: 10px 12px 10px 0; border-bottom: 1px solid var(--line-2); color: var(--mute); }
+.doc th { font: 600 12.5px/1.4 var(--sans); letter-spacing: .05em; text-transform: uppercase; color: var(--ink); }
+.doc td:first-child { color: var(--ink); font-weight: 600; }
+.doc td:first-child a { color: var(--accent); }
+.doc-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; margin: 34px 0 0 !important; padding-top: 24px; border-top: 1px solid var(--line-2); }
+.doc-cta .btn { color: #fff; text-decoration: none; }
+.doc-cta span { flex: 1 1 240px; font-size: 15px; }
+@media (max-width: 640px) {
+  .doc table, .doc thead, .doc tbody, .doc tr, .doc td { display: block; }
+  .doc thead { display: none; }
+  .doc tr { padding: 10px 0; border-bottom: 1px solid var(--line-2); }
+  .doc td { border: 0; padding: 2px 0; }
+}

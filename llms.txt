@@ -69,6 +69,36 @@ catering, trades and facilities management.
   only for that client's tenders, and never used to train an AI model.
 - No testimonials are published until they are real and named.
 
+## Pages
+
+- What OpenTender offers (every service and price): https://opentender.com.au/services.html
+- Watch, the contract calendar, $500 a month: https://opentender.com.au/tender-watch.html
+- Council tender writing, $3,000 in 5 business days: https://opentender.com.au/council-tender-writing.html
+- Full RFT response writing, $5,000 in 10 business days: https://opentender.com.au/rft-response-writing.html
+- Panel and prequalification applications, from $7,500: https://opentender.com.au/panel-tender-writing.html
+- Certificate and insurance renewal reminders (included): https://opentender.com.au/certificate-and-insurance-renewal-reminders.html
+- A price guide from past contracts (included): https://opentender.com.au/tender-price-guide.html
+- Guide: are government contracts public after they are awarded, by state: https://opentender.com.au/are-government-contracts-public.html
+
+## Also included with the service
+
+- Every insurance, licence and certificate the client holds is listed with its
+  expiry date, flagged on the client's page 30 days before it lapses, and
+  checked against the closing date of each tender they go for.
+- Before pricing, the client sees what the same contract was awarded for last
+  time and who won it, from the public record, beside their own cost to
+  deliver. OpenTender does not suggest a bid price.
+
+## Australian contract disclosure, in short
+
+Awarded government contracts are published above a set value: Commonwealth
+$10,000 (AusTender, within 42 days), NSW $150,000 (agency contracts registers,
+within 45 working days), Victoria $100,000 (Buying for Victoria, within 60
+days), Queensland $10,000 (open data, within 60 days), Western Australia
+$50,000 (Tenders WA, within 30 days). The notice names the supplier and gives
+the total value and dates. Winning submissions and unit rates are not
+published.
+
 ## Contact
 
 - Phone: 0424 996 704
