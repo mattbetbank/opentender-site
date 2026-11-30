@@ -76,3 +76,4 @@ catering, trades and facilities management.
 - Web: https://opentender.com.au/
 - Terms: https://opentender.com.au/terms.html
 - Privacy: https://opentender.com.au/privacy.html
+- Security: https://opentender.com.au/security.html
