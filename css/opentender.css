@@ -360,3 +360,7 @@ html.js .reveal.in { opacity: 1; transform: none; }
   .doc tr { padding: 10px 0; border-bottom: 1px solid var(--line-2); }
   .doc td { border: 0; padding: 2px 0; }
 }
+
+/* Five footer columns once Industries joined (1 Dec 2026): three across on a tablet, five on a desktop. */
+@media (min-width: 700px) and (max-width: 999px) { .foot .cols { grid-template-columns: repeat(3, 1fr); } }
+@media (min-width: 1000px) { .foot .cols { grid-template-columns: 1.3fr repeat(4, 1fr); } }
