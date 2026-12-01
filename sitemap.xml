@@ -21,67 +21,77 @@
     <changefreq>yearly</changefreq>
   </url>
   <url>
-    <loc>https://opentender.com.au/services.html</loc>
+    <loc>https://opentender.com.au/services/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://opentender.com.au/tender-watch.html</loc>
+    <loc>https://opentender.com.au/services/tender-watch/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://opentender.com.au/council-tender-writing.html</loc>
+    <loc>https://opentender.com.au/services/council-tender-writing/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://opentender.com.au/rft-response-writing.html</loc>
+    <loc>https://opentender.com.au/services/rft-response-writing/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://opentender.com.au/panel-tender-writing.html</loc>
+    <loc>https://opentender.com.au/services/panel-tender-writing/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://opentender.com.au/certificate-and-insurance-renewal-reminders.html</loc>
+    <loc>https://opentender.com.au/services/certificate-and-insurance-renewal-reminders/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://opentender.com.au/tender-price-guide.html</loc>
+    <loc>https://opentender.com.au/services/tender-price-guide/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://opentender.com.au/are-government-contracts-public.html</loc>
+    <loc>https://opentender.com.au/guides/are-government-contracts-public/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://opentender.com.au/cleaning-tenders.html</loc>
+    <loc>https://opentender.com.au/industries/cleaning-tenders/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://opentender.com.au/security-tenders.html</loc>
+    <loc>https://opentender.com.au/industries/security-tenders/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://opentender.com.au/facility-management-tenders.html</loc>
+    <loc>https://opentender.com.au/industries/facility-management-tenders/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://opentender.com.au/waste-tenders.html</loc>
+    <loc>https://opentender.com.au/industries/waste-tenders/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
   </url>
   <url>
-    <loc>https://opentender.com.au/training-tenders.html</loc>
+    <loc>https://opentender.com.au/industries/training-tenders/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://opentender.com.au/industries/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://opentender.com.au/guides/</loc>
     <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
   </url>

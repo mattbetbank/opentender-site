@@ -71,19 +71,21 @@ catering, trades and facilities management.
 
 ## Pages
 
-- What OpenTender offers (every service and price): https://opentender.com.au/services.html
-- Watch, the contract calendar, $500 a month: https://opentender.com.au/tender-watch.html
-- Council tender writing, $3,000 in 5 business days: https://opentender.com.au/council-tender-writing.html
-- Full RFT response writing, $5,000 in 10 business days: https://opentender.com.au/rft-response-writing.html
-- Panel and prequalification applications, from $7,500: https://opentender.com.au/panel-tender-writing.html
-- Certificate and insurance renewal reminders (included): https://opentender.com.au/certificate-and-insurance-renewal-reminders.html
-- A price guide from past contracts (included): https://opentender.com.au/tender-price-guide.html
-- Guide: are government contracts public after they are awarded, by state: https://opentender.com.au/are-government-contracts-public.html
-- Cleaning tenders: what panels score, contract sizes, the award: https://opentender.com.au/cleaning-tenders.html
-- Security tenders: guarding and patrols, the NSW Master licence sizes: https://opentender.com.au/security-tenders.html
-- Facility management tenders: what they ask for and how they are priced: https://opentender.com.au/facility-management-tenders.html
-- Waste tenders: which are worth bidding for a smaller operator: https://opentender.com.au/waste-tenders.html
-- Training tenders: scope of registration comes first: https://opentender.com.au/training-tenders.html
+- What OpenTender offers (every service and price): https://opentender.com.au/services/
+- Watch, the contract calendar, $500 a month: https://opentender.com.au/services/tender-watch/
+- Council tender writing, $3,000 in 5 business days: https://opentender.com.au/services/council-tender-writing/
+- Full RFT response writing, $5,000 in 10 business days: https://opentender.com.au/services/rft-response-writing/
+- Panel and prequalification applications, from $7,500: https://opentender.com.au/services/panel-tender-writing/
+- Certificate and insurance renewal reminders (included): https://opentender.com.au/services/certificate-and-insurance-renewal-reminders/
+- A price guide from past contracts (included): https://opentender.com.au/services/tender-price-guide/
+- Guide: are government contracts public after they are awarded, by state: https://opentender.com.au/guides/are-government-contracts-public/
+- Tender writing by industry (hub, with contract sizes): https://opentender.com.au/industries/
+- Tender guides (hub): https://opentender.com.au/guides/
+- Cleaning tenders: what panels score, contract sizes, the award: https://opentender.com.au/industries/cleaning-tenders/
+- Security tenders: guarding and patrols, the NSW Master licence sizes: https://opentender.com.au/industries/security-tenders/
+- Facility management tenders: what they ask for and how they are priced: https://opentender.com.au/industries/facility-management-tenders/
+- Waste tenders: which are worth bidding for a smaller operator: https://opentender.com.au/industries/waste-tenders/
+- Training tenders: scope of registration comes first: https://opentender.com.au/industries/training-tenders/
 
 ## Also included with the service
 
